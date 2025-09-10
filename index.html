@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Car World</title>
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous">
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js" integrity="sha384-FKyoEForCGlyvwx9Hj09JcYn3nv7wiPVlz7YYwJrWVcXK/BmnVDxM+D2scQbITxI" crossorigin="anonymous"></script>
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+
+  <script src="./task.js"></script>
+</head>
+<body>
+    <section style="width: 100%;height: 800px;font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif; background-color: rgb(65, 65, 66);">
+      <h1  class="display-1 text-center text-white" style="padding-top: 30px;">CAR WORLD</h1>
+<div style="display: flex;justify-content: space-evenly; margin-top: 70px;">
+    <div class="card" style="width: 26rem;height: 400px;background-color: rgb(57, 78, 64);border: 2px solid  rgb(111, 122, 101);">
+  <div class="card-body">
+    <h3 class="card-title" style="color: rgb(251, 247, 247); text-align: center;font-weight: 500px">Enter Details</h3><br>
+    <h6 class="card-subtitle mb-2 text-light">Car Brand</h6>
+    <input id="carBrand" type="text" placeholder="Car Brand"style="width: 20rem;border: 1px solid rgb(111, 122, 101); background-color: rgb(110, 137, 116); padding: 8px; border-radius: 10px;">
+    <br><br>
+        <h6 class="card-subtitle mb-2 text-light">Price</h6>
+    <input id="carPrice" type="text" placeholder="price" style="width: 20rem;border: 1px solid rgb(111, 122, 101);; background-color:rgb(110, 137, 116); padding: 8px; border-radius: 10px;">
+    <br><br>
+    <h6 class="card-subtitle mb-2 text-light">key</h6>
+    <input id="carKey" type="text" placeholder="key" style="width: 20rem;border: 1px solid rgb(111, 122, 101); background-color:rgb(110, 137, 116); padding: 8px; border-radius: 10px;">
+    <br><br>
+    <button class="btn btn-success" style="margin-left: 120px;" onclick="storeRec()">store records</button>
+  </div>
+</div>
+
+
+<div class="card" style="width: 18rem;height: 280px;background-color: rgb(70, 82, 94); border: 2px solid rgb(97, 105, 114);">
+  <div class="card-body">
+    <h3 class="card-title" style="color: rgb(255, 255, 255); text-align: center;font-weight: bold;">Enter Key To Retrieve Item</h3><br>
+    <h6 class="card-subtitle mb-2 text-light">Key</h6>
+    <input id="srchKy" type="text" placeholder="key" style="width: 10rem;border: 1px solid rgb(101, 108, 121); background-color:rgb(130, 138, 153); padding: 8px; border-radius: 10px;">
+    <br><br>
+<button type="button" class="btn btn-primary" style="margin-left: 50px;" onclick="retrieveRec()">Retrieve records</button> 
+      <div id="result"></div>
+
+
+
+</div>
+</div><div class="card" style="width: 18rem;height: 280px;background-color: rgb(101, 66, 66);border: 2px solid rgb(138, 106, 106);">
+  <div class="card-body">
+    <h3 class="card-title" style="color: rgb(245, 245, 245); text-align: center;font-weight: bold;">Enter Key To Delete Item</h3><br>
+    <h6 class="card-subtitle mb-2 text-light">Key</h6>
+        <input id="delKy" type="text" placeholder="key" style="width: 10rem;border: 1px solid rgb(172, 163, 163); background-color:rgb(134, 114, 114); padding: 8px; border-radius: 10px;">
+<br><br>
+<button type="button" class="btn btn-danger" style="margin-left: 50px;" onclick="removeRec()">Remove Records</button>
+  </div>
+</div>
+</div>
+<div class="d-grid" style="margin-left:600px; padding: 50px;">
+  <button class="btn btn-light" style="width: 20rem;" onclick="clearAll()" type="button">Clear All Records</button>
+</div>
+</section>
+</body>
+</html>
