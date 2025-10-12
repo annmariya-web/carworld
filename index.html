@@ -7,55 +7,135 @@
   <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous">
   <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js" integrity="sha384-FKyoEForCGlyvwx9Hj09JcYn3nv7wiPVlz7YYwJrWVcXK/BmnVDxM+D2scQbITxI" crossorigin="anonymous"></script>
     <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
-
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=BBH+Sans+Bartle&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css" integrity="sha512-2SwdPD6INVrV/lHTZbO2nodKhrnDdJK9/kg2XD1r9uGqPo1cUbujc+IYdlYdEErWNu69gVcYgdxlmVmzTWnetw==" crossorigin="anonymous" referrerpolicy="no-referrer" />
   <script src="./task.js"></script>
 </head>
 <body>
-    <section style="width: 100%;height: 800px;font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif; background-color: rgb(65, 65, 66);">
-      <h1  class="display-1 text-center text-white" style="padding-top: 30px;">CAR WORLD</h1>
-<div style="display: flex;justify-content: space-evenly; margin-top: 70px;">
-    <div class="card" style="width: 26rem;height: 400px;background-color: rgb(57, 78, 64);border: 2px solid  rgb(111, 122, 101);">
-  <div class="card-body">
-    <h3 class="card-title" style="color: rgb(251, 247, 247); text-align: center;font-weight: 500px">Enter Details</h3><br>
-    <h6 class="card-subtitle mb-2 text-light">Car Brand</h6>
-    <input id="carBrand" type="text" placeholder="Car Brand"style="width: 20rem;border: 1px solid rgb(111, 122, 101); background-color: rgb(110, 137, 116); padding: 8px; border-radius: 10px;">
-    <br><br>
-        <h6 class="card-subtitle mb-2 text-light">Price</h6>
-    <input id="carPrice" type="text" placeholder="price" style="width: 20rem;border: 1px solid rgb(111, 122, 101);; background-color:rgb(110, 137, 116); padding: 8px; border-radius: 10px;">
-    <br><br>
-    <h6 class="card-subtitle mb-2 text-light">key</h6>
-    <input id="carKey" type="text" placeholder="key" style="width: 20rem;border: 1px solid rgb(111, 122, 101); background-color:rgb(110, 137, 116); padding: 8px; border-radius: 10px;">
-    <br><br>
-    <button class="btn btn-success" style="margin-left: 120px;" onclick="storeRec()">store records</button>
+  <header class="bg-black w-100 gap-4 d-flex" style="height: 80px; padding-left: 100px;">
+ <img src="https://cdn.vectorstock.com/i/500p/49/45/car-icon-isolated-front-view-logo-vector-48574945.jpg" width="150px" height="250px" class="pt-3 ps-3" alt=""> <h2 style=" font-family: 'BBH Sans Bartle', 'sans-serif;';color: white;padding-top: 30px;">CARNOVA</h2>
+ <ul class="d-flex gap-5" style="font-family: 'Trebuchet MS', 'Lucida Sans Unicode', 'Lucida Grande', 'Lucida Sans', Arial, sans-serif; margin-left: 200px; padding-top: 40px;"> <a href="#home" style="text-decoration: none;color: rgb(251, 249, 249);"><li> HOME</li></a>
+ <a href="#register" style="text-decoration: none;color: rgb(252, 252, 252);"><li>REGISTER</li></a>
+ <a href="#home" style="text-decoration: none;color: rgb(247, 242, 242);"><li>FAQ</li></a>
+ <a href="#home" style="text-decoration: none;color: rgb(250, 250, 250);"><li>CONTACT US</li></a>
+<a href="#home" style="text-decoration: none;color: rgb(255, 255, 255);"><li>SIGN UP</li></ul></a>
+  </header>
+<section id="home" style="background-repeat: no-repeat; background-size: cover; width: 100%; height: 700px; background-image: url('https://spn-sta.spinny.com/blog/20220228142243/ezgif.com-gif-maker-98-5.jpg');">
+<div class="w-100 h-100 bg-black bg-opacity-50">
+
+  <h1 class="text-white text-center opacity-50" style="font-family: 'BBH Sans Bartle', 'sans-serif'; font-size: 120px;padding-top: 170px;">CARNOVA</h1>    <h2 class="text-center text-white" style="font-family: 'Times New Roman', Times, serif;font-size: large;width: 380px;margin-left:250px;">DRIVE YOUR DREAM , NOT JUST YOUR CAR.</h2><div style="margin-left: 250px;width: 150px;border-top: 1px solid rgb(255, 255, 255);"> <a href="#register" style="text-decoration: none; color: black;" ><button class="p-2 mt-2 bg-light bg-opacity-75">Get Start</button></a></div>
+
+</div>
+</section>
+<section class="w-100" style="background-color: rgba(2, 2, 2, 0.878);"><div class="w-100" style="height: 200px;margin-left: 200px;font-family: Georgia, 'Times New Roman', Times, serif;"><ul class="d-flex p-5 text-white opacity-75" style="gap: 150px;"> <li class="text-center pt-2"> SWIFT <br> 22 km/l <br> Sporty and Smooth</li>
+<li class="text-center pt-2">HYUNDAI CRETA<br> 17–21 km/l <br> Stylish SUV</li>
+<li class="text-center pt-2">TATA NEXON <br> 18–24 km/l <br> SUV & Tech Features</li>
+<li class="text-center pt-2">KIA SELTOS <br> 16–20 km/l <br> Premium Design</li></ul></div>
+  <div class="row d-flex" ><div class="col" style="background-repeat: no-repeat;background-size: cover;background-image: url('https://media.autoexpress.co.uk/image/private/s--X-WVjvBW--/f_auto,t_content-image-full-desktop@1/v1686667899/autoexpress/2023/06/Subaru%20Outback%20Mk6%20dashboard.jpg');width: 100%; height: 250px;"></div><div class="col" style="background-repeat: no-repeat;background-size: cover;background-image: url('https://images.hindustantimes.com/auto/img/2024/03/03/1600x900/Aurus_Senat_2_1708943249438_1709452007223.jpeg');width: 100%;height: 250px;"></div></div>
+  <div class=" text-white opacity-75" style="height: 350px;padding-top: 50px; width: 1000px; text-align: justify;margin-left: 250px;">
+    <h1 class="text-center" style="font-family: Georgia, 'Times New Roman', Times, serif;">OVERVIEW</h1> <br>
+    <p style="font-family: Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;">Welcome to CarNova — your one-stop destination for easy and reliable car registration services.
+We simplify the entire process of vehicle registration so you can focus on what truly matters — the drive.
+
+Whether you’re buying a new car, transferring ownership, or renewing registration, our platform ensures a smooth, fast, and transparent experience.
+
+Explore top car models, compare their features, and register your vehicle online — all in just a few clicks!We feature some of the most popular and trusted car models on Indian roads each known for performance and style.</p>
   </div>
-</div>
+</section>
+<section class="w-100" style="background-color: rgba(2, 2, 2, 0.878); height: 500px;">
+  <div class="d-flex p-5" style="height: 500px;gap: 10px;">
+
+    <img src="https://img.freepik.com/premium-photo/captivating-snapshot-sleek-black-lamborghini-ar-32_1000124-231314.jpg" width="700px" alt="">
+<img src="https://gallery.yopriceville.com/var/albums/Cars/Cool_Black_Car_Wallpaper.jpg?m=1629778765" width="700px" alt="">
+  </div>
+</section>
 
 
-<div class="card" style="width: 18rem;height: 280px;background-color: rgb(70, 82, 94); border: 2px solid rgb(97, 105, 114);">
+
+    <section id="register" style="width: 100%; background-color: rgba(2, 2, 2, 0.878);font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;">
+
+    <div class="container">
+
+    <!-- Add Car -->
+    <div class="card p-4 rounded-0" style="background-color: rgb(40, 39, 39);">
+      <h4 style="color: white;"><i class="fa-solid fa-square-plus" style="color: white;"></i> Add New Car</h4>
+      <form id="carForm">
+        <div class="row mt-3">
+          <div class="col-md-3">
+            <input style="border-bottom: 2px solid white;" type="text" id="carId" class="text-white" placeholder="Car ID" required />
+          </div>
+          <div class="col-md-3">
+            <input style="border-bottom: 2px solid white;" type="text" id="carName" class="text-white" placeholder="Car Name" required />
+          </div>
+          <div class="col-md-3">
+            <input style="border-bottom: 2px solid white;" type="text" id="carBrand" class="text-white" placeholder="Brand" required />
+          </div>
+          <div class="col-md-3">
+            <input style="border-bottom: 2px solid white;" type="number" id="carYear" class="text-white" placeholder="Year" required />
+          </div>
+        </div>
+
+        <div class="row mt-3">
+          <div class="col-md-3">
+            <input style="border-bottom: 2px solid white;" type="text" id="fuelType" class="text-white" placeholder="Fuel Type" />
+          </div>
+          <div class="col-md-3">
+            <input style="border-bottom: 2px solid white;"  type="text" id="transmission" class="text-white" placeholder="Transmission" />
+          </div>
+          <div class="col-md-3">
+            <input style="border-bottom: 2px solid white;" type="text" id="price" class="text-white" placeholder="Price" />
+          </div>
+          <div class="col-md-3">
+            <input style="border-bottom: 2px solid white;" type="text" id="mileage" class="text-white" placeholder="Mileage" />
+          </div>
+        </div>
+<br>
+        <div class="row mt-3">
+          <div class="col-md-6">
+            <input type="file" id="carImage" class="form-control rounded-0" accept="image/*" />
+          </div>
+        </div>
+
+        <div class="mt-4 text-center">
+          <button type="button" class="btn btn-secondary px-4 rounded-0" onclick="addCar()">
+            <i class="fa-solid fa-plus"></i> Add Car
+          </button>
+        </div>
+      </form>
+    </div>
+
+    <!-- Retrieve / Delete -->
+    <div class="card p-4 rounded-0"  style="background-color: rgb(40, 39, 39);">
+      <h4 class="text-white"><i class="fa-solid fa-magnifying-glass"></i> Retrieve Car</h4>
+      <div class="input-group mt-3">
+        <input  style="border-bottom: 2px solid white;" type="text" id="searchId" class="text-white" placeholder="Enter Car ID" />
+      </div> <br>
+              <button class="btn btn-success rounded-0" style="width: 150px;" onclick="retrieveCar()">Retrieve</button>
+
+      <div id="searchResult" class="mt-4"></div>
+    </div>
+
+<div class="card container" style="height: 250px;background-color: rgb(40, 39, 39);padding-top: 20px;">
   <div class="card-body">
-    <h3 class="card-title" style="color: rgb(255, 255, 255); text-align: center;font-weight: bold;">Enter Key To Retrieve Item</h3><br>
-    <h6 class="card-subtitle mb-2 text-light">Key</h6>
-    <input id="srchKy" type="text" placeholder="key" style="width: 10rem;border: 1px solid rgb(101, 108, 121); background-color:rgb(130, 138, 153); padding: 8px; border-radius: 10px;">
-    <br><br>
-<button type="button" class="btn btn-primary" style="margin-left: 50px;" onclick="retrieveRec()">Retrieve records</button> 
-      <div id="result"></div>
-
-
-
-</div>
-</div><div class="card" style="width: 18rem;height: 280px;background-color: rgb(101, 66, 66);border: 2px solid rgb(138, 106, 106);">
-  <div class="card-body">
-    <h3 class="card-title" style="color: rgb(245, 245, 245); text-align: center;font-weight: bold;">Enter Key To Delete Item</h3><br>
-    <h6 class="card-subtitle mb-2 text-light">Key</h6>
-        <input id="delKy" type="text" placeholder="key" style="width: 10rem;border: 1px solid rgb(172, 163, 163); background-color:rgb(134, 114, 114); padding: 8px; border-radius: 10px;">
+      <h4 class="text-white"><i class="fa-solid fa-magnifying-glass"></i>Delete item</h4>
+    <h6 class="card-subtitle mb-2 text-light">ID</h6>
+        <input  style="border-bottom: 2px solid white;color: white;" id="delKy" type="text" placeholder="key">
 <br><br>
-<button type="button" class="btn btn-danger" style="margin-left: 50px;" onclick="removeRec()">Remove Records</button>
+<button type="button" class="btn btn-danger rounded-0" onclick="removeRec()">Remove Records</button>
   </div>
 </div>
+
+  </div>
+
+
 </div>
 <div class="d-grid" style="margin-left:600px; padding: 50px;">
   <button class="btn btn-light" style="width: 20rem;" onclick="clearAll()" type="button">Clear All Records</button>
 </div>
 </section>
+<footer style="background-color: rgba(2, 2, 2, 0.878); height: 100px; padding: 15px; text-align: center;"><p class="text-center text-white opacity-75 pt-3"> <i class="fa-solid fa-location-dot" style="color: #ffffff;"></i> | Demo city , Londom | <i class="fa-solid fa-envelope" style="color: #fafafa;"></i> user@gmail.com</p></footer>
 </body>
 </html>
