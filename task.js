@@ -1,60 +1,104 @@
-function storeRec(){
-    const carDetails = {
-        brand:carBrand.value,
-        price:carPrice.value,
-        key:carKey.value,
-    }
-        if(carDetails.brand=="" ||carDetails.price=="" ||carDetails.key=="") {
-      alert('Please fill all fields');
-      return;
-    }
-else{
-    if(carDetails.key in localStorage){
-    alert("Already existed");
 
-    }
-    else{
-        localStorage.setItem(carDetails.key,JSON.stringify(carDetails))
-        alert("Added successfully!")
-    }
-}
-}
+    // Add Car
+    function addCar() {
+      let cars = JSON.parse(localStorage.getItem("cars")) || [];
+      let id = document.getElementById("carId").value.trim();
 
-function retrieveRec(){
-    let enterKey = srchKy.value
-    console.log(enterKey);
-    if(enterKey in localStorage){
-        let showDatas = JSON.parse(localStorage.getItem(enterKey))
-        console.log(showDatas);
-        result.innerHTML = `<div class="card" style="width: 18rem;">
-  <div class="card-header">
-    DETAILS
-  </div>
-  <ul class="list-group list-group-flush">
-    <li class="list-group-item">BRAND: ${showDatas.brand}</li>
-    <li class="list-group-item">PRICE:${showDatas.price}</li>
-    <li class="list-group-item">KEY:${showDatas.key}</li>
-  </ul>
-</div>`
+      if (cars.some((car) => car.id === id)) {
+        alert("Car ID already exists!");
+        return;
+      }
+
+      let file = document.getElementById("carImage").files[0];
+      if (!file) {
+        alert("Please upload an image!");
+        return;
+      }
+
+      const reader = new FileReader();
+      reader.onload = function (event) {
+        let car = {
+          id,
+          name: document.getElementById("carName").value,
+          brand: document.getElementById("carBrand").value,
+          year: document.getElementById("carYear").value,
+          fuel: document.getElementById("fuelType").value,
+          transmission: document.getElementById("transmission").value,
+          price: document.getElementById("price").value,
+          mileage: document.getElementById("mileage").value,
+          image: event.target.result, // Base64 image
+        };
+
+        cars.push(car);
+        localStorage.setItem("cars", JSON.stringify(cars));
+        alert("Car added successfully!");
+
+      };
+      reader.readAsDataURL(file);
     }
-    else{
-        alert("not found")
-    }
-}
 
 
-function removeRec(){
-let deleteKey = delKy.value
-console.log(deleteKey);
-if(deleteKey in localStorage){
-    alert("deleted")
-    JSON.parse(localStorage.removeItem(deleteKey))
+    // Retrieve Car
+    function retrieveCar() {
+      let id = document.getElementById("searchId").value.trim();
+      let cars = JSON.parse(localStorage.getItem("cars")) || [];
+      let car = cars.find((c) => c.id === id);
+      let resultDiv = document.getElementById("searchResult");
+
+      if (car) {
+        resultDiv.innerHTML = `
+          <div class="card p-3 shadow-sm">
+            <h5><i class="fa-solid fa-car"></i> Car Details</h5>
+            <img src="${car.image}" width="200" class="mt-2 mb-3" alt="Car Image">
+            <p><b>ID:</b> ${car.id}</p>
+            <p><b>Name:</b> ${car.name}</p>
+            <p><b>Brand:</b> ${car.brand}</p>
+            <p><b>Year:</b> ${car.year}</p>
+            <p><b>Fuel:</b> ${car.fuel}</p>
+            <p><b>Transmission:</b> ${car.transmission}</p>
+            <p><b>Price:</b> ${car.price}</p>
+            <p><b>Mileage:</b> ${car.mileage}</p>
+          </div>`;
+      } else {
+        resultDiv.innerHTML = `<div class="alert alert-warning">No car found with ID ${id}</div>`;
+      }
+    }
+ // Delete Car
+function removeRec() {
+  let id = document.getElementById("delKy").value.trim();
+  let cars = JSON.parse(localStorage.getItem("cars")) || [];
+  let newCars = cars.filter((car) => car.id !== id);
+
+  if (cars.length === newCars.length) {
+    alert("Car ID not found!");
+    return;
+  }
+
+  localStorage.setItem("cars", JSON.stringify(newCars));
+  alert("Car deleted successfully!");
+  
+  // Clear search results display
+  document.getElementById("searchResult").innerHTML = "";
+
+  // Clear the delete input field
+  document.getElementById("delKy").value = "";
+
+  // Update all cars display if you have a showCars() function
+  if (typeof showCars === "function") showCars();
 }
-else{
-    alert("invalid key")
-}
-}
-function clearAll(){
-localStorage.clear()
-alert("all cleared")
+
+// Clear all cars
+function clearAll() {
+  localStorage.clear();
+  alert("All records cleared!");
+
+  // Clear any displayed search results
+  document.getElementById("searchResult").innerHTML = "";
+
+  // Clear all input fields if needed
+  document.getElementById("delKy").value = "";
+  document.getElementById("searchId").value = "";
+
+  // Update all cars display if you have a showCars() function
+  if (typeof showCars === "function") showCars();
 }
